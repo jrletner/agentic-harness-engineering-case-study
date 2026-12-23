@@ -1,5 +1,7 @@
 # Agentic Harness Engineering
 
+![Agentic Harness Engineering: plan, build, verify and reset](assets/banner.svg)
+
 > **The model is only one part of the system. How it receives instructions, manages context, delegates work, verifies outcomes, and resumes execution matters just as much.**
 >
 > A technical case study in engineering structured, controlled AI-assisted software development workflows.
